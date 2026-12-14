@@ -1,13 +1,17 @@
 name: build
+
 on:
   push:
   workflow_dispatch:
+
 jobs:
   build:
-        runs-on: macos-15-intel
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
+
       - run: brew install ldid dpkg make
+
       - name: Theos и SDK
         run: |
           git clone --depth 1 --recursive https://github.com/theos/theos.git $HOME/theos
@@ -15,12 +19,14 @@ jobs:
           cd /tmp/sdks
           git sparse-checkout set iPhoneOS16.5.sdk
           cp -R iPhoneOS16.5.sdk $HOME/theos/sdks/
+
       - name: Сборка
         run: |
           mkdir -p layout/Library/PreferenceLoader/Preferences
           cp prefs.plist layout/Library/PreferenceLoader/Preferences/ClockStretch.plist
           export THEOS=$HOME/theos
           gmake package FINALPACKAGE=1
+
       - uses: actions/upload-artifact@v4
         with:
           name: ClockStretch-deb
