@@ -1,0 +1,9 @@
+Package: com.local.clockstretch
+Name: ClockStretch
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: Длинные часы на экране блокировки: цвет, стекло, шрифт
+Maintainer: me
+Author: me
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.0)

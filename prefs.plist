@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>entry</key>
+  <dict>
+    <key>cell</key><string>PSLinkCell</string>
+    <key>label</key><string>ClockStretch</string>
+  </dict>
+  <key>items</key>
+  <array>
+    <dict>
+      <key>cell</key><string>PSSwitchCell</string>
+      <key>label</key><string>Включить</string>
+      <key>key</key><string>enabled</string>
+      <key>default</key><true/>
+      <key>defaults</key><string>com.local.clockstretch</string>
+      <key>PostNotification</key><string>com.local.clockstretch/reload</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSGroupCell</string>
+      <key>label</key><string>Часы</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSLinkListCell</string>
+      <key>detail</key><string>PSListItemsController</string>
+      <key>label</key><string>Вытянутость</string>
+      <key>key</key><string>size</string>
+      <key>default</key><integer>1</integer>
+      <key>validTitles</key>
+      <array><string>Стандартная</string><string>Средняя</string><string>Максимальная</string></array>
+      <key>validValues</key>
+      <array><integer>0</integer><integer>1</integer><integer>2</integer></array>
+      <key>defaults</key><string>com.local.clockstretch</string>
+      <key>PostNotification</key><string>com.local.clockstretch/reload</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSLinkListCell</string>
+      <key>detail</key><string>PSListItemsController</string>
+      <key>label</key><string>Цвет</string>
+      <key>key</key><string>color</string>
+      <key>default</key><integer>0</integer>
+      <key>validTitles</key>
+      <array><string>Как в системе</string><string>Белый</string><string>Чёрный</string><string>Красный</string><string>Оранжевый</string><string>Жёлтый</string><string>Зелёный</string><string>Бирюзовый</string><string>Синий</string><string>Фиолетовый</string><string>Розовый</string><string>Свой (HEX)</string></array>
+      <key>validValues</key>
+      <array><integer>0</integer><integer>1</integer><integer>2</integer><integer>3</integer><integer>4</integer><integer>5</integer><integer>6</integer><integer>7</integer><integer>8</integer><integer>9</integer><integer>10</integer><integer>11</integer></array>
+      <key>defaults</key><string>com.local.clockstretch</string>
+      <key>PostNotification</key><string>com.local.clockstretch/reload</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSEditTextCell</string>
+      <key>label</key><string>HEX</string>
+      <key>key</key><string>hex</string>
+      <key>default</key><string>FF8800</string>
+      <key>defaults</key><string>com.local.clockstretch</string>
+      <key>PostNotification</key><string>com.local.clockstretch/reload</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSLinkListCell</string>
+      <key>detail</key><string>PSListItemsController</string>
+      <key>label</key><string>Размытие (стекло)</string>
+      <key>key</key><string>glass</string>
+      <key>default</key><integer>0</integer>
+      <key>validTitles</key>
+      <array><string>Выключено</string><string>Лёгкое</string><string>Среднее</string><string>Сильное</string></array>
+      <key>validValues</key>
+      <array><integer>0</integer><integer>1</integer><integer>2</integer><integer>3</integer></array>
+      <key>defaults</key><string>com.local.clockstretch</string>
+      <key>PostNotification</key><string>com.local.clockstretch/reload</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSLinkListCell</string>
+      <key>detail</key><string>PSListItemsController</string>
+      <key>label</key><string>Шрифт часов</string>
+      <key>key</key><string>font</string>
+      <key>default</key><integer>0</integer>
+      <key>validTitles</key>
+      <array><string>Как в системе</string><string>Округлый</string><string>С засечками</string><string>Моноширинный</string><string>Узкий</string><string>Тонкий</string><string>Жирный</string></array>
+      <key>validValues</key>
+      <array><integer>0</integer><integer>1</integer><integer>2</integer><integer>3</integer><integer>4</integer><integer>5</integer><integer>6</integer></array>
+      <key>defaults</key><string>com.local.clockstretch</string>
+      <key>PostNotification</key><string>com.local.clockstretch/reload</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSGroupCell</string>
+      <key>label</key><string>Непрозрачность</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSliderCell</string>
+      <key>key</key><string>alpha</string>
+      <key>default</key><real>1.0</real>
+      <key>min</key><real>0.2</real>
+      <key>max</key><real>1.0</real>
+      <key>showValue</key><true/>
+      <key>defaults</key><string>com.local.clockstretch</string>
+      <key>PostNotification</key><string>com.local.clockstretch/reload</string>
+    </dict>
+  </array>
+</dict>
+</plist>
