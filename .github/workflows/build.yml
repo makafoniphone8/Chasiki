@@ -1,5 +1,4 @@
 name: build
-
 on:
   push:
   workflow_dispatch:
@@ -10,7 +9,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - run: brew install ldid dpkg make
+      - name: Инструменты
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
+          HOMEBREW_NO_INSTALL_CLEANUP: "1"
+        run: |
+          brew install ldid dpkg make || true
+          brew link --overwrite --force ldid dpkg make || true
+          which ldid dpkg-deb gmake
 
       - name: Theos и SDK
         run: |
